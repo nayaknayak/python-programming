@@ -6,4 +6,5 @@ class InventoryState(TypedDict,total="false"):
     product_name: str
     requested_qty: int | None
     available_qty: int | None
+    unit_price: float | None
     response: str

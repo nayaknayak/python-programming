@@ -1,5 +1,5 @@
 
-from Db_Connection import get_db_connection
+from Database.Db_Connection import get_db_connection
 
 
 def get_product_by_id(record_id):
