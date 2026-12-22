@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../AI_SQL_QUERY_ASSISTANCE/.idea/AI_SQL_QUERY_ASSISTANCE.iml" filepath="$PROJECT_DIR$/../AI_SQL_QUERY_ASSISTANCE/.idea/AI_SQL_QUERY_ASSISTANCE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../StockSense AI/.idea/StockSense AI.iml" filepath="$PROJECT_DIR$/../StockSense AI/.idea/StockSense AI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../StockSense_AI_LangGraph/.idea/StockSense_AI_LangGraph.iml" filepath="$PROJECT_DIR$/../StockSense_AI_LangGraph/.idea/StockSense_AI_LangGraph.iml" />
+    </modules>
+  </component>
+</project>
